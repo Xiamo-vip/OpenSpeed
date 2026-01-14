@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="OpenSpeed.vcxproj" Id="2b592add-84e4-4543-ba86-cd88d5392083" />
+</Solution>
